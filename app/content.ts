@@ -131,12 +131,12 @@ const d = (from: string, to: string, close: string, fi: string, en: string, days
 });
 
 export const live = {
-  updated: "2026-11-24",
+  updated: "2026-12-22",
   // Shown in the black bar on every page. Empty string hides it.
-  // Antti's text from the drop box, 23.11.2026.
+  // Antti's text from the drop box, 20.12.2026.
   notice: {
-    fi: "Joulupuoti avautuu la 28.11. klo 11.00!",
-    en: "The Christmas shop opens on Sat 28 Nov at 11:00!",
+    fi: "Olemme talvitauolla, toiminta jatkuu keväällä.",
+    en: "We are on our winter break and will be back in the spring.",
   },
   // Café and vintage shop opening days. Antti's 2027 list, 29.10.2026.
   openDays: [
